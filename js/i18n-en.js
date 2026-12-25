@@ -1442,7 +1442,17 @@ export const EN = {"Đã chép lời nhờ. Mở trợ lý AI bạn hay dùng r�
 "Chỉ soi bằng iPhone, iPad của bạn":"Scan only with your own iPhone or iPad",
 "Hiện mã riêng":"Show private code",
 "Đã được duyệt trong app ngoài màn hình? Bấm icon LearnEnglishX đó, khỏi đăng ký lại.":"Already approved in the home screen app? Tap that LearnEnglishX icon instead of signing up again.",
-"Bấm Mở app chính mà không thấy gì thì chép liên kết, mở Safari hoặc Chrome rồi dán vào thanh địa chỉ.":"If Open the main app does nothing, copy the link, open Safari or Chrome and paste it in the address bar."};
+"Bấm Mở app chính mà không thấy gì thì chép liên kết, mở Safari hoặc Chrome rồi dán vào thanh địa chỉ.":"If Open the main app does nothing, copy the link, open Safari or Chrome and paste it in the address bar.",
+"iPhone mở bằng Safari hay Firefox đều được.":"Safari and Firefox on iPhone both work.",
+"Trang này mở bên trong app Claude nên chưa cài được. Bấm nút này trước:":"This page is open inside the Claude app, so it can't be installed from here. Tap this first:",
+"Mở Safari hoặc Firefox, chạm giữ thanh địa chỉ, chọn Paste and Go (Dán và đi).":"Open Safari or Firefox, touch and hold the address bar, choose Paste and Go.",
+"Bấm dấu ba chấm của trình duyệt, ở góc trên hoặc góc dưới.":"Tap the browser's three dots, at the top or bottom corner.",
+"Chọn Add to Home screen (Thêm vào màn hình chính) hoặc Install app (Cài đặt ứng dụng).":"Choose Add to Home screen or Install app.",
+"Bấm Install (Cài đặt) hoặc Add (Thêm).":"Tap Install or Add.",
+"Bấm nút Chia sẻ trong thanh địa chỉ: ô vuông có mũi tên chỉ lên.":"Tap the Share button in the address bar: a square with an arrow pointing up.",
+"Không thấy dòng Add to Home Screen? Mở trang này bằng Safari rồi bấm Cài lên máy.":"No Add to Home Screen? Open this page in Safari, then tap Install.",
+"Mở bằng Safari":"Open in Safari",
+"App vừa cài là một chỗ riêng với trình duyệt. Mở app đó rồi mới gửi đăng ký hoặc dán tin duyệt.":"The app you just installed is separate from the browser. Open it first, then send your sign-up or paste your approval message."};
 export const PAT = [["Write a natural American English conversation between two people. Situation: {}. 10 to 14 short lines, casual spoken style with contractions. Use this exact format, one line each, with the Vietnamese meaning after a vertical bar, and nothing else:\nA: English sentence | nghĩa tiếng Việt\nB: English sentence | nghĩa tiếng Việt","Write a natural American English conversation between two people. Situation: {0}. 10 to 14 short lines, casual spoken style with contractions. Use this exact format, one line each, with the Vietnamese meaning after a vertical bar, and nothing else:\nA: English sentence | nghĩa tiếng Việt\nB: English sentence | nghĩa tiếng Việt"],
 ["{} sẽ nói trước. Bạn trả lời theo gợi ý hoặc theo ý mình. Nghe không kịp thì nói \"Sorry, could you say that again?\"","{0} speaks first. Reply with a hint or in your own words. If you miss something, say \"Sorry, could you say that again?\""],
 ["Bài hội thoại \"{}\" cho app LearnEnglishX. Chép cả tin này, mở app, vào Hội thoại của tôi, bấm Nhận bài:\n{}","A conversation called \"{0}\" for LearnEnglishX. Copy this whole message, open the app, go to My conversations and tap Receive:\n{1}"],
