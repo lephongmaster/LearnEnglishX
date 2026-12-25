@@ -1,6 +1,7 @@
 // Trang của chủ app: nhận đơn đăng ký, duyệt, gửi lại tin duyệt
 import { h, icon, btn, ibtn, tile, seg, group, toast, sfx, sheet, ask, setT, tr } from './ui.js';
 import * as P from './pass.js';
+import { qrSheet } from './setup.js';
 import { page, go, drawNav as nav } from './app.js';
 import { avatar } from './v-talk.js';
 export async function copyText(t) { try { await navigator.clipboard.writeText(t); return true; } catch { const a = h('textarea', { style: 'position:fixed;opacity:0;top:0', readonly: true }); a.value = t; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch { } a.remove(); return ok; } }
@@ -18,5 +19,5 @@ export function vHV(d) {
   const ta = h('textarea', { rows: 3, placeholder: 'Dán cả tin nhắn đăng ký vào đây', 'aria-label': 'Tin nhắn đăng ký', oninput: () => { if (P.parse(ta.value)?.k === 'duyet') review(ta.value, ta); } });
   const inv = () => sendText(`${tr('Mời bạn học tiếng Anh cùng mình, miễn phí. Mở link này, điền tên rồi gửi đơn lại cho mình nhé:')} ${P.base()}`, 'Đã chép lời mời. Dán vào Zalo hoặc Messenger.');
   draw(); if (first) review('#/duyet/' + first);
-  return page('Học viên', { sub: 'Ai cũng phải được bạn duyệt mới vào học được' }, h('div.two', {}, h('div', {}, group('Duyệt người mới', h('div.card.pastebox', {}, h('ol.stepsl', {}, h('li', {}, 'Bấm Gửi lời mời, gửi cho người muốn học.'), h('li', {}, 'Người đó điền tên rồi nhắn đơn lại cho bạn.'), h('li', {}, 'Chép cả tin đó, dán vào ô dưới, bấm Duyệt.')), h('div.rowb', {}, btn('Gửi lời mời', inv, { icon: 'upload', cls: 'prim' })), ta, navigator.clipboard?.readText && h('div.rowb', {}, btn('Dán từ bộ nhớ', async () => { try { const t = await navigator.clipboard.readText(); review(t, ta); } catch { ta.focus(); toast('Bấm vào ô rồi dán bằng tay nhé.'); } }, { icon: 'copy' })))), box), h('div', {}, group('Đã duyệt', list))));
+  return page('Học viên', { sub: 'Ai cũng phải được bạn duyệt mới vào học được' }, h('div.two', {}, h('div', {}, group('Duyệt người mới', h('div.card.pastebox', {}, h('ol.stepsl', {}, h('li', {}, 'Bấm Gửi lời mời, gửi cho người muốn học.'), h('li', {}, 'Người đó điền tên rồi nhắn đơn lại cho bạn.'), h('li', {}, 'Chép cả tin đó, dán vào ô dưới, bấm Duyệt.')), h('div.rowb', {}, btn('Gửi lời mời', inv, { icon: 'upload', cls: 'prim' }), btn('Hiện mã QR', () => qrSheet(), { icon: 'phone' })), ta, navigator.clipboard?.readText && h('div.rowb', {}, btn('Dán từ bộ nhớ', async () => { try { const t = await navigator.clipboard.readText(); review(t, ta); } catch { ta.focus(); toast('Bấm vào ô rồi dán bằng tay nhé.'); } }, { icon: 'copy' })))), box), h('div', {}, group('Đã duyệt', list))));
 }

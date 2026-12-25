@@ -2,11 +2,12 @@
 // Chìa khóa bài học được khóa bằng khóa riêng của đúng máy đã đăng ký (ECDH P-256 và AES-GCM), nên tin duyệt không dùng được ở máy khác.
 import * as db from './db.js';
 import * as V from './vault.js';
+import { st, save } from './store.js';
 import { APP, OWN, LOCK } from './config.js';
 const S = crypto.subtle, C = { name: 'ECDH', namedCurve: 'P-256' }, enc = new TextEncoder(), dec = new TextDecoder();
 const b64 = u => btoa(String.fromCharCode(...u)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), un = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
 export const base = () => LOCK ? location.origin + location.pathname : APP;
-export const parse = t => { const m = String(t || '').match(/#\/(duyet|vao|chu)\/([\w-]+)/); return m ? { k: m[1], d: m[2] } : null; };
+export const parse = t => { const m = String(t || '').match(/#\/(duyet|vao|chu)\/([\w-]+)(?:\/([\w-]+))?/); return m ? { k: m[1], d: m[2], x: m[3] } : null; };
 const fpOf = async pub => [...new Uint8Array(await S.digest('SHA-256', pub)).slice(0, 4)].map(x => x.toString(16).padStart(2, '0')).join('').toUpperCase();
 const aes = async (priv, pubRaw, a, b) => { const pk = await S.importKey('raw', pubRaw, C, false, []), z = new Uint8Array(await S.deriveBits({ name: 'ECDH', public: pk }, priv, 256)), m = new Uint8Array(z.length + 130); m.set(z); m.set(a, z.length); m.set(b, z.length + 65); return S.importKey('raw', await S.digest('SHA-256', m), 'AES-GCM', false, ['encrypt', 'decrypt']); };
 // ---------- người học ----------
@@ -27,7 +28,9 @@ export async function out() { await V.wipe(); await db.del('kv', 'pass'); }
 let own = OWN; export const isOwner = () => !!own; export const ownCode = () => own;
 export async function restoreOwner() { if (!own) own = (await db.get('kv', 'own'))?.code || ''; return !!own; }
 export async function beOwner(code) { const p = parse(code); const c = (p?.k === 'chu' ? p.d : code).trim().toUpperCase(); if (!await V.setCode(c)) return false; own = c; await db.put('kv', { id: 'own', code: c }); return true; }
-export const ownerLink = () => `${base()}#/chu/${own}`;
+// liên kết chủ app mang theo tên, mức học, mục tiêu và ngôn ngữ, để máy mới vào thẳng trang Hôm nay (nằm sau dấu #, không gửi tới máy chủ)
+export const ownerLink = () => `${base()}#/chu/${own}${st.onb ? '/' + b64(enc.encode(JSON.stringify([st.set.name, st.set.level, st.set.goal, st.set.lang]))) : ''}`;
+export function bossSetup(x) { if (st.onb || !x) return; try { const [n, l, g, la] = JSON.parse(dec.decode(un(x))); if (typeof n === 'string' && n.trim()) st.set.name = n.trim().slice(0, 20); if ([0, 1, 2, 3].includes(l)) st.set.level = l; if ([10, 15, 30, 45].includes(g)) st.set.goal = g; if (la === 'en' || la === 'vi') st.set.lang = la; st.onb = true; save(); } catch { } }
 export async function readAsk(d) { try { const u = un(d); if (u.length < 67 || u[0] !== 4) return null; const pub = u.slice(0, 65); await S.importKey('raw', pub, C, false, []); const [name, ...n] = dec.decode(u.slice(65)).split('\n'); return { pub, name: name.slice(0, 40) || '?', note: n.join(' ').slice(0, 200), fp: await fpOf(pub) }; } catch { return null; } }
 export const students = async () => (await db.get('kv', 'hv'))?.l || [], keep = l => db.put('kv', { id: 'hv', l });
 // boss: cho máy này quyền chủ app (chỉ con dùng khi chính chủ app gửi đơn)

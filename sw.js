@@ -1,5 +1,5 @@
 // Lưu app để dùng khi không có mạng. __V__ được thay lúc đóng gói.
-const V = '73d5c877', SHELL = 'moloi-shell-' + V, MEDIA = 'moloi-media';
+const V = '66a9d912', SHELL = 'moloi-shell-' + V, MEDIA = 'moloi-media';
 const isMedia = p => /\/(audio|models)\//.test(p) || /\.wasm$/.test(p);
 let man; const manifest = async () => man ||= caches.open(SHELL).then(c => c.match('files.json')).then(r => r.json());
 self.addEventListener('install', e => e.waitUntil((async () => {
