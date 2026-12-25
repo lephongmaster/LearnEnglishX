@@ -1,0 +1,258 @@
+awesome	a|tuyệt vời, quá đã; đáng kinh ngạc|That was an awesome trip.=Chuyến đi đó quá đã.
+cool	a|hay, ngầu, tuyệt; mát mẻ; bình tĩnh|That's so cool!=Hay quá!~v|làm mát, nguội đi
+guy	n|anh chàng, gã; (số nhiều) mọi người|Hey guys, what's up?=Chào mọi người, có gì mới không?
+stuff	n|đồ đạc, thứ, chuyện|I have a lot of stuff to do.=Tôi có nhiều việc phải làm.~v|nhồi, nhét
+get	v|được, có được, nhận; lấy, mua; hiểu; trở nên; đến nơi|I'll get you a coffee.=Để tôi lấy cho bạn ly cà phê.
+got	v|đã có, đã nhận (quá khứ của get)|I got your message.=Tôi nhận được tin nhắn của bạn rồi.
+gotten	v|đã được, đã trở nên (quá khứ phân từ của get)|It has gotten better.=Mọi thứ đã khá hơn.
+go	v|đi; trở nên; diễn ra; hợp với|How did it go?=Mọi chuyện thế nào rồi?~n|lượt, lần thử
+gonna	v|sẽ, sắp (nói nhanh của going to)|I'm gonna be late.=Tôi sắp trễ rồi.
+wanna	v|muốn (nói nhanh của want to)|Do you wanna come?=Bạn muốn đi không?
+gotta	v|phải (nói nhanh của have got to)|I gotta go.=Tôi phải đi đây.
+kinda	r|hơi, khá là (nói nhanh của kind of)|I'm kinda tired.=Tôi hơi mệt.
+sorta	r|đại khái, kiểu như (nói nhanh của sort of)
+gimme	v|đưa tôi (nói nhanh của give me)
+lemme	v|để tôi (nói nhanh của let me)
+dunno	v|không biết (nói nhanh của don't know)
+would	x|sẽ, muốn (lịch sự hoặc giả định); đã từng thường|I would love to.=Tôi rất muốn.
+could	x|có thể (quá khứ hoặc lịch sự của can)|Could you help me?=Bạn giúp tôi được không?
+should	x|nên, phải|You should try it.=Bạn nên thử đi.
+might	x|có thể, có lẽ|It might rain.=Có thể trời sẽ mưa.~n|sức mạnh
+yeah	i|ừ, vâng, đúng rồi
+yep	i|ừ, đúng vậy
+nope	i|không
+yo	i|này, ê (chào thân mật)
+huh	i|hả, hử
+oops	i|ôi, chết rồi (lỡ làm sai)
+wow	i|chà, ôi trời
+hey	i|này, chào
+okay	a|được, ổn|Are you okay?=Bạn ổn chứ?~i|được rồi
+ok	a|được, ổn
+lol	i|cười to (viết tắt khi nhắn tin)
+btw	r|nhân tiện (viết tắt của by the way)
+app	n|ứng dụng (trên điện thoại, máy tính)|Is there an app for that?=Có ứng dụng nào làm việc đó không?
+website	n|trang web
+online	a|trực tuyến, trên mạng~r|trên mạng|I bought it online.=Tôi mua trên mạng.
+email	n|thư điện tử|Send me an email.=Gửi email cho tôi nhé.~v|gửi thư điện tử
+text	n|tin nhắn; văn bản|I got your text.=Tôi nhận được tin nhắn của bạn.~v|nhắn tin
+selfie	n|ảnh tự chụp
+wifi	n|mạng không dây|What's the wifi password?=Mật khẩu wifi là gì?
+laptop	n|máy tính xách tay
+smartphone	n|điện thoại thông minh
+blog	n|nhật ký trên mạng, blog~v|viết blog
+vlog	n|video nhật ký~v|quay video nhật ký
+podcast	n|chương trình âm thanh trên mạng
+streaming	n|việc phát trực tuyến
+download	v|tải về~n|bản tải về
+upload	v|tải lên
+username	n|tên đăng nhập
+password	n|mật khẩu
+screenshot	n|ảnh chụp màn hình
+hashtag	n|thẻ chủ đề (dấu #)
+charger	n|cục sạc|Can I borrow your charger?=Cho tôi mượn cục sạc được không?
+binge	v|xem hoặc ăn một mạch rất nhiều|We binged the whole show.=Chúng tôi xem một mạch hết cả phim.~n|cuộc ăn xả láng
+takeout	n|đồ ăn mua mang về|Let's order takeout.=Gọi đồ ăn mang về đi.
+checkout	n|quầy tính tiền; việc trả phòng
+barista	n|người pha cà phê
+latte	n|cà phê sữa kiểu Ý
+espresso	n|cà phê đậm pha máy
+brunch	n|bữa sáng muộn gộp bữa trưa
+veggie	n|rau củ; người ăn chay~a|chay
+gluten	n|chất gluten trong bột mì
+leftovers	n|đồ ăn thừa
+fridge	n|tủ lạnh
+freezer	n|ngăn đông, tủ đông
+microwave	n|lò vi sóng~v|hâm bằng lò vi sóng
+condo	n|căn hộ chung cư (mua)
+roommate	n|bạn cùng phòng
+landlord	n|chủ nhà cho thuê
+rideshare	n|xe đi chung, xe công nghệ
+gym	n|phòng tập thể dục|I hit the gym after work.=Tôi đi tập sau giờ làm.
+workout	n|buổi tập thể dục
+cardio	n|bài tập tim mạch
+jet-lagged	a|mệt vì lệch múi giờ
+carry-on	n|hành lý xách tay
+swamped	a|ngập việc|I'm swamped today.=Hôm nay tôi ngập việc.
+exhausted	a|kiệt sức, mệt lử
+starving	a|đói lả|I'm starving.=Tôi đói lả rồi.
+broke	a|cháy túi, hết tiền|I'm broke this month.=Tháng này tôi cháy túi.~v|đã làm vỡ (quá khứ của break)
+hilarious	a|buồn cười quá chừng
+gorgeous	a|đẹp lộng lẫy
+creepy	a|rợn người, đáng sợ
+picky	a|kén chọn, khó tính
+laid-back	a|thoải mái, dễ tính
+outgoing	a|cởi mở, thích giao lưu
+nerdy	a|mọt sách
+sketchy	a|đáng ngờ, không an toàn
+pricey	a|hơi đắt
+legit	a|thật, chính đáng, xịn
+fancy	a|sang trọng, cầu kỳ~v|thích, muốn (Anh)
+messy	a|bừa bộn, rối
+bummed	a|buồn, thất vọng|I'm bummed about it.=Tôi buồn vì chuyện đó.
+bummer	n|chuyện đáng tiếc|What a bummer!=Tiếc thật!
+buddy	n|bạn thân, chiến hữu
+bro	n|anh em, ông bạn (thân mật)
+folks	n|mọi người; bố mẹ, gia đình
+kid	n|đứa trẻ, con|Do you have kids?=Bạn có con chưa?~v|đùa|Are you kidding?=Bạn đùa à?
+mom	n|mẹ
+dad	n|bố, ba
+grandma	n|bà
+grandpa	n|ông
+sibling	n|anh chị em ruột
+fiance	n|vị hôn phu
+buck	n|đô la (thân mật); con hươu đực|It costs ten bucks.=Nó giá mười đô.
+grand	n|một nghìn đô~a|lớn, hoành tráng
+quarter	n|đồng 25 xu; một phần tư; quý
+dime	n|đồng 10 xu
+nickel	n|đồng 5 xu; kền
+mall	n|trung tâm mua sắm
+parking lot	n|bãi đậu xe
+grocery store	n|cửa hàng thực phẩm
+gas station	n|trạm xăng
+credit card	n|thẻ tín dụng
+debit card	n|thẻ ghi nợ
+social media	n|mạng xã hội
+high school	n|trường cấp ba
+living room	n|phòng khách
+rush hour	n|giờ cao điểm
+traffic jam	n|kẹt xe
+part-time	a|bán thời gian
+full-time	a|toàn thời gian
+small talk	n|chuyện xã giao
+deal	n|thỏa thuận; món hời; chuyện|It's not a big deal.=Chuyện nhỏ thôi mà.~v|xử lý, đối phó (với with)
+date	n|buổi hẹn hò; ngày tháng; quả chà là|We're going on a date.=Chúng tôi đi hẹn hò.~v|hẹn hò
+crush	n|người mình thầm thích|I have a crush on her.=Tôi thầm thích cô ấy.~v|nghiền nát
+mess	n|sự bừa bộn, mớ rắc rối
+chill	v|thư giãn, bình tĩnh~a|thoải mái, dễ chịu~n|cái lạnh
+hang	v|treo; đi chơi (với out)|Let's hang out this weekend.=Cuối tuần này đi chơi nhé.
+crash	v|đâm, va; ngủ nhờ; sập (máy)|Can I crash at your place?=Tôi ngủ nhờ nhà bạn được không?~n|vụ va chạm
+grab	v|lấy nhanh, mua nhanh; chộp lấy|Let's grab a bite.=Đi ăn chút gì đi.
+figure	v|nghĩ là, đoán|I figured you'd say that.=Tôi đoán bạn sẽ nói vậy.~n|con số; hình dáng; nhân vật
+guess	v|đoán; nghĩ là|I guess so.=Chắc là vậy.~n|sự phỏng đoán
+awkward	a|ngượng ngùng, khó xử|That was awkward.=Lúc đó ngượng thật.
+weird	a|kỳ lạ, lạ lùng
+pretty	r|khá, tương đối|It's pretty good.=Khá ngon đấy.~a|xinh, đẹp
+super	r|cực kỳ, rất~a|tuyệt
+actually	r|thật ra, thực ra|Actually, I changed my mind.=Thật ra tôi đổi ý rồi.
+basically	r|về cơ bản, nói chung là
+literally	r|đúng nghĩa đen; thật sự là
+definitely	r|chắc chắn rồi
+totally	r|hoàn toàn
+seriously	r|thật sự, nghiêm túc|Seriously?=Thật hả?
+honestly	r|thật lòng mà nói
+hopefully	r|hy vọng là
+apparently	r|nghe đâu là, có vẻ như
+anyway	r|dù sao đi nữa
+though	r|nhưng mà, tuy nhiên (cuối câu)|It's expensive, though.=Nhưng mà nó đắt.~c|mặc dù
+like	v|thích~p|như, giống như|What's it like?=Nó như thế nào?~r|kiểu như (từ đệm khi nói)
+please	i|làm ơn, vui lòng~v|làm vui lòng
+right	a|đúng; bên phải|You're right.=Bạn nói đúng.~n|quyền; bên phải~r|ngay
+mind	n|tâm trí, đầu óc~v|phiền, ngại|Do you mind if I sit here?=Tôi ngồi đây có phiền không?
+mean	v|có nghĩa là; có ý|What do you mean?=Ý bạn là sao?~a|xấu tính, keo kiệt
+care	v|quan tâm, bận tâm|I don't care.=Tôi không bận tâm.~n|sự chăm sóc
+work	v|làm việc; hoạt động, hiệu quả|Does Friday work for you?=Thứ Sáu tiện cho bạn không?~n|công việc, chỗ làm
+line	n|hàng, dòng xếp hàng; dòng; đường kẻ|Are you in line?=Bạn đang xếp hàng à?
+check	v|kiểm tra, xem|Let me check.=Để tôi xem.~n|hóa đơn (nhà hàng); séc|Can we get the check?=Cho chúng tôi tính tiền.
+bill	n|hóa đơn; tờ tiền; dự luật
+tip	n|tiền boa; mẹo; đầu mút~v|cho tiền boa
+order	v|gọi món, đặt hàng|Are you ready to order?=Bạn gọi món chưa?~n|đơn hàng; thứ tự; mệnh lệnh
+appointment	n|cuộc hẹn (bác sĩ, công việc)
+schedule	n|lịch trình~v|lên lịch
+available	a|rảnh, có sẵn|Are you available tomorrow?=Mai bạn rảnh không?
+rent	n|tiền thuê nhà~v|thuê
+apartment	n|căn hộ
+elevator	n|thang máy
+sidewalk	n|vỉa hè
+restroom	n|nhà vệ sinh (nơi công cộng)
+trash	n|rác
+soda	n|nước ngọt có ga
+fries	n|khoai tây chiên
+appetizer	n|món khai vị
+dessert	n|món tráng miệng
+allergic	a|bị dị ứng|I'm allergic to nuts.=Tôi dị ứng các loại hạt.
+flight	n|chuyến bay
+gate	n|cổng (lên máy bay)
+boss	n|sếp
+coworker	n|đồng nghiệp
+resume	n|sơ yếu lý lịch~v|tiếp tục
+deadline	n|hạn chót
+overtime	n|giờ làm thêm
+raise	n|việc tăng lương~v|nâng lên; nuôi dạy
+laid	v|đã đặt (quá khứ của lay)
+give up	v|bỏ cuộc, từ bỏ|Don't give up.=Đừng bỏ cuộc.
+hang out	v|đi chơi, tụ tập
+show up	v|xuất hiện, đến|He didn't show up.=Anh ấy không đến.
+figure out	v|tìm ra, hiểu ra|I'll figure it out.=Tôi sẽ tìm ra cách.
+find out	v|tìm hiểu, phát hiện
+look for	v|tìm kiếm
+look after	v|chăm sóc
+look forward to	v|mong chờ|I look forward to it.=Tôi rất mong chờ.
+look up	v|tra cứu
+run out of	v|hết, cạn|We ran out of milk.=Nhà hết sữa rồi.
+run into	v|tình cờ gặp
+come up with	v|nghĩ ra
+come over	v|ghé nhà chơi
+come on	i|thôi nào, cố lên
+pick up	v|đón; nhặt lên; nghe máy|I'll pick you up at six.=Sáu giờ tôi đón bạn.
+drop off	v|thả xuống, gửi lại
+put off	v|trì hoãn
+put on	v|mặc vào
+take off	v|cởi ra; cất cánh
+take care of	v|lo liệu, chăm sóc|I'll take care of it.=Để tôi lo.
+turn on	v|bật lên
+turn off	v|tắt đi
+turn down	v|từ chối; vặn nhỏ
+turn out	v|hóa ra
+get along	v|hòa hợp
+get over	v|vượt qua, quên đi
+get up	v|thức dậy, đứng dậy
+get rid of	v|vứt bỏ, tống khứ
+get back	v|quay lại; lấy lại
+go ahead	v|cứ làm đi, mời
+go on	v|tiếp tục; xảy ra|What's going on?=Có chuyện gì vậy?
+go over	v|xem lại, rà lại
+work out	v|tập thể dục; ổn thỏa|It'll all work out.=Mọi chuyện sẽ ổn thôi.
+break up	v|chia tay
+break down	v|hỏng máy; suy sụp
+call off	v|hủy bỏ
+calm down	v|bình tĩnh lại
+catch up	v|bắt kịp; hỏi thăm chuyện cũ|Let's catch up soon.=Hôm nào gặp hỏi thăm nhé.
+check in	v|làm thủ tục nhận phòng, lên máy bay
+check out	v|trả phòng; ngó thử|Check this out!=Xem cái này đi!
+eat out	v|ăn ngoài
+fill out	v|điền (mẫu đơn)
+hold on	v|chờ chút; giữ chặt|Hold on a second.=Chờ một chút.
+keep up	v|theo kịp; duy trì|Keep it up!=Cứ thế phát huy!
+let down	v|làm thất vọng
+make up	v|bịa ra; làm lành; bù lại
+pass out	v|ngất đi
+pay back	v|trả lại tiền
+point out	v|chỉ ra
+sign up	v|đăng ký
+slow down	v|chậm lại
+stand for	v|viết tắt của, đại diện cho
+stay up	v|thức khuya
+throw away	v|vứt đi
+try on	v|mặc thử
+wake up	v|thức dậy
+used to	v|đã từng; (be used to) quen với|I used to live here.=Tôi từng sống ở đây.
+supposed to	v|phải, đáng lẽ|You're supposed to be here.=Đáng lẽ bạn phải ở đây.
+a lot	r|nhiều|Thanks a lot.=Cảm ơn nhiều.
+kind of	r|hơi, kiểu như
+by the way	r|nhân tiện
+as well	r|cũng
+of course	r|tất nhiên
+at least	r|ít nhất
+right now	r|ngay bây giờ
+right away	r|ngay lập tức
+all right	a|ổn, được
+no way	i|không đời nào, thật á
+never mind	i|bỏ qua đi, không sao
+piece of cake	n|chuyện dễ như ăn bánh
+rain check	n|hẹn dịp khác|Can I take a rain check?=Cho tôi hẹn dịp khác nhé?
+hit the road	v|lên đường
+once in a while	r|thỉnh thoảng
+on purpose	r|cố ý
+in person	r|gặp trực tiếp
+on time	r|đúng giờ
+in time	r|kịp lúc

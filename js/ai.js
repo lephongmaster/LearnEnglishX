@@ -1,0 +1,14 @@
+// AI miễn phí: mô hình và bộ dịch có sẵn trong Chrome trên máy tính. Máy không có thì soạn sẵn lời nhờ để dán vào trợ lý AI bạn đang dùng.
+import { h, icon, sheet } from './ui.js';
+const OPT = { expectedInputs: [{ type: 'text', languages: ['en'] }], expectedOutputs: [{ type: 'text', languages: ['en'] }] };
+const within = (p, ms, v) => Promise.race([p, new Promise(r => setTimeout(() => r(v), ms))]); // có trình duyệt nhận lệnh mà không bao giờ trả lời
+export async function lmReady() { try { return 'LanguageModel' in self && await within(LanguageModel.availability(OPT), 2500, null) === 'available'; } catch { return false; } }
+export async function askLM(system, q, signal = AbortSignal.timeout?.(45000)) { const s = await LanguageModel.create({ ...OPT, signal, initialPrompts: [{ role: 'system', content: system }] }); try { return (await s.prompt(q, { signal })).replace(/\*\*|__|^#+ /gm, '').trim(); } finally { s.destroy?.(); } }
+const T = new Map();
+export async function trState(a = 'en', b = 'vi') { try { return 'Translator' in self ? await within(Translator.availability({ sourceLanguage: a, targetLanguage: b }), 2500, 'unavailable') : 'unavailable'; } catch { return 'unavailable'; } }
+export async function translator(a = 'en', b = 'vi', prog) { const k = a + b; if (T.has(k)) return T.get(k); if (await trState(a, b) === 'unavailable') return null; let last = Date.now(); const ctl = new AbortController(); const mk = Translator.create({ sourceLanguage: a, targetLanguage: b, signal: ctl.signal, monitor(m) { m.addEventListener('downloadprogress', e => { last = Date.now(); prog?.(e.loaded); }); } }); const stuck = new Promise(r => { const t = setInterval(() => { if (Date.now() - last > 20000) { clearInterval(t); ctl.abort(); r(null); } }, 1000); mk.then(() => clearInterval(t), () => clearInterval(t)); }); const t = await Promise.race([mk, stuck]); if (t) T.set(k, t); return t; }
+export const gtr = (q, a = 'en', b = 'vi') => `https://translate.google.com/?sl=${a}&tl=${b}&op=translate&text=${encodeURIComponent(q.slice(0, 1500))}`;
+export function promptSheet(title, tx, extra) {
+  const open = ok => sheet(title, h('div', {}, h('p', {}, ok ? 'Đã chép lời nhờ. Mở trợ lý AI bạn hay dùng rồi dán vào.' : 'Chép đoạn dưới đây rồi dán vào trợ lý AI bạn hay dùng.'), h('textarea', { readonly: true, rows: 7, lang: 'en', 'aria-label': 'Lời nhờ' }, tx), h('div.rowb', {}, [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/app']].map(([n, u]) => h('a.btn', { href: u, target: '_blank', rel: 'noopener' }, icon('ext'), h('span', { lang: 'en' }, n)))), h('p.hint', {}, 'Dùng bản miễn phí của các trợ lý này cũng được.'), extra));
+  return (navigator.clipboard?.writeText(tx) || Promise.reject()).then(() => open(true), () => open(false));
+}
